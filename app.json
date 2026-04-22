@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "CoffeeBliss",
+    "slug": "coffee-bliss",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FDF6EE"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.coffeebliss.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FDF6EE"
+      },
+      "package": "com.coffeebliss.app"
+    },
+    "fonts": [
+      {
+        "src": "./assets/fonts/Poppins-Regular.ttf",
+        "fontWeight": "400"
+      },
+      {
+        "src": "./assets/fonts/Poppins-Medium.ttf",
+        "fontWeight": "500"
+      },
+      {
+        "src": "./assets/fonts/Poppins-SemiBold.ttf",
+        "fontWeight": "600"
+      },
+      {
+        "src": "./assets/fonts/Poppins-Bold.ttf",
+        "fontWeight": "700"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "onboarding": [
+    {
+      "id": 1,
+      "title": "Fall in Love with Coffee in Blissful Delight!",
+      "subtitle": "Discover the finest coffee beans sourced from around the world, roasted to perfection just for you.",
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=600&fit=crop"
+    },
+    {
+      "id": 2,
+      "title": "Handcrafted with Passion",
+      "subtitle": "Every cup tells a story. Our baristas craft each drink with precision and love.",
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=600&fit=crop"
+    },
+    {
+      "id": 3,
+      "title": "Delivered to Your Door",
+      "subtitle": "From our shop to your doorstep. Fresh, hot, and exactly how you like it.",
+      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&h=600&fit=crop"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Cappuccino",
+      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=200&h=200&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Espresso",
+      "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=200&h=200&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Latte",
+      "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=200&h=200&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Mocha",
+      "image": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=200&h=200&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Cold Brew",
+      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=200&h=200&fit=crop"
+    }
+  ],
+  "promos": [
+    {
+      "id": 1,
+      "title": "Buy one get one FREE",
+      "subtitle": "On all Cappuccino this week",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&h=400&fit=crop",
+      "bgColor": "#C67C4E"
+    }
+  ],
+  "featured": [
+    {
+      "id": 1,
+      "name": "Caffe Mocha",
+      "price": 4.53,
+      "rating": 4.8,
+      "reviews": 230,
+      "image": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&h=400&fit=crop",
+      "description": "Rich espresso combined with chocolate syrup and steamed milk, topped with whipped cream.",
+      "sizes": ["S", "M", "L"],
+      "extras": ["Extra Shot", "Whipped Cream", "Caramel Drizzle", "Oat Milk"]
+    },
+    {
+      "id": 2,
+      "name": "Caramel Latte",
+      "price": 5.20,
+      "rating": 4.9,
+      "reviews": 318,
+      "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=400&h=400&fit=crop",
+      "description": "Smooth latte with rich caramel syrup, perfectly balanced with creamy steamed milk.",
+      "sizes": ["S", "M", "L"],
+      "extras": ["Extra Shot", "Whipped Cream", "Vanilla Syrup", "Almond Milk"]
+    },
+    {
+      "id": 3,
+      "name": "Iced Americano",
+      "price": 3.75,
+      "rating": 4.6,
+      "reviews": 195,
+      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=400&h=400&fit=crop",
+      "description": "Bold double-shot espresso poured over ice for a clean, refreshing caffeine kick.",
+      "sizes": ["S", "M", "L"],
+      "extras": ["Extra Shot", "Lemon Twist", "Simple Syrup"]
+    },
+    {
+      "id": 4,
+      "name": "Flat White",
+      "price": 4.90,
+      "rating": 4.7,
+      "reviews": 276,
+      "image": "https://images.unsplash.com/photo-1592663527359-cf6642f54cff?w=400&h=400&fit=crop",
+      "description": "Velvety microfoam over a double ristretto. Smooth, strong, and perfectly balanced.",
+      "sizes": ["S", "M", "L"],
+      "extras": ["Extra Shot", "Oat Milk", "Soy Milk"]
+    },
+    {
+      "id": 5,
+      "name": "Vanilla Frappe",
+      "price": 5.50,
+      "rating": 4.5,
+      "reviews": 142,
+      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=400&fit=crop",
+      "description": "Blended iced coffee with vanilla, milk, and ice, topped with whipped cream.",
+      "sizes": ["S", "M", "L"],
+      "extras": ["Extra Shot", "Whipped Cream", "Chocolate Drizzle", "Caramel Drizzle"]
+    },
+    {
+      "id": 6,
+      "name": "Espresso",
+      "price": 2.95,
+      "rating": 4.9,
+      "reviews": 410,
+      "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400&h=400&fit=crop",
+      "description": "Pure, intense single-origin espresso. The foundation of all great coffee drinks.",
+      "sizes": ["Single", "Double"],
+      "extras": ["Extra Shot"]
+    }
+  ],
+  "popular": [
+    {
+      "id": 7,
+      "name": "Hazelnut Latte",
+      "price": 5.10,
+      "rating": 4.7,
+      "reviews": 189,
+      "image": "https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=400&h=400&fit=crop",
+      "description": "Warm hazelnut flavor blended with espresso and steamed milk for a nutty delight.",
+      "sizes": ["S", "M", "L"],
+      "extras": ["Extra Shot", "Whipped Cream", "Oat Milk"]
+    },
+    {
+      "id": 8,
+      "name": "Macchiato",
+      "price": 3.85,
+      "rating": 4.6,
+      "reviews": 167,
+      "image": "https://images.unsplash.com/photo-1553909489-cd47e0907980?w=400&h=400&fit=crop",
+      "description": "Espresso stained with a dash of foamed milk. Bold, simple, elegant.",
+      "sizes": ["S", "M", "L"],
+      "extras": ["Extra Shot", "Caramel Drizzle"]
+    }
+  ]
+}
